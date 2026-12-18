@@ -25,20 +25,20 @@ Bluetooth ligado.
 ## Uso
 
 ```bash
-# Use o AppImage pronto em dist/, ou compile com ./build.sh
-chmod +x dist/powersaver-x86_64.AppImage
+# Baixe o AppImage da aba Releases, ou compile com ./build.sh
+chmod +x powersaver-x86_64.AppImage
 
-./dist/powersaver-x86_64.AppImage                  # monitora (loop)
-./dist/powersaver-x86_64.AppImage --once           # aplica o modo atual e sai
-./dist/powersaver-x86_64.AppImage --advise         # roda o conselheiro uma vez
-./dist/powersaver-x86_64.AppImage --install-helper # instala o helper de root (1x, pede senha)
+./powersaver-x86_64.AppImage                  # monitora (loop)
+./powersaver-x86_64.AppImage --once           # aplica o modo atual e sai
+./powersaver-x86_64.AppImage --advise         # roda o conselheiro uma vez
+./powersaver-x86_64.AppImage --install-helper # instala o helper de root (1x, pede senha)
 ```
 
 Para iniciar automaticamente no login, copie o `.desktop` de exemplo:
 
 ```bash
 mkdir -p ~/.config/autostart
-sed "s|Exec=.*|Exec=$PWD/dist/powersaver-x86_64.AppImage|" \
+sed "s|Exec=.*|Exec=$PWD/powersaver-x86_64.AppImage|" \
     AppDir/powersaver.desktop > ~/.config/autostart/powersaver.desktop
 ```
 
