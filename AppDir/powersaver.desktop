@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=powersaver
+Comment=Monitor de economia de bateria orientado a eventos
+Exec=powersaver
+Icon=powersaver
+Categories=Utility;
+Terminal=false
